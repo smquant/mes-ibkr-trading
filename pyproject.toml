@@ -1,0 +1,18 @@
+[project]
+name = "mes-ibkr-trading"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "ib-insync",
+  "pandas",
+  "numpy",
+  "pytz",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["config*", "broker*", "data*", "features*", "strategies*", "risk*", "execution*", "engine*", "research*", "tests*"]
