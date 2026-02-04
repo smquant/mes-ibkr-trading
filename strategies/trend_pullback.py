@@ -1,5 +1,6 @@
 import pandas as pd
 
+
 class TrendPullbackStrategy:
     def __init__(self, max_position: int = 1):
         self.max_position = max_position

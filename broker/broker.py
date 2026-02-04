@@ -1,5 +1,6 @@
 from ib_insync import IB, ContFuture, util
 
+
 class IBKRBroker:
     def __init__(self, host: str, port: int, client_id: int, timeout: int = 5):
         self.host = host
@@ -10,7 +11,9 @@ class IBKRBroker:
 
     def connect(self) -> IB:
         util.startLoop()
-        self.ib.connect(self.host, self.port, clientId=self.client_id, timeout=self.timeout)
+        self.ib.connect(
+            self.host, self.port, clientId=self.client_id, timeout=self.timeout
+        )
         return self.ib
 
     def disconnect(self) -> None:

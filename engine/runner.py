@@ -1,5 +1,6 @@
 from data.store import bars_to_df
 
+
 class Runner:
     def __init__(self, ib, bars, strategy, executor, store_path: str):
         self.ib = ib

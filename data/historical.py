@@ -1,6 +1,9 @@
 from ib_insync import IB
 
-def fetch_historical(ib: IB, contract, duration: str, bar_size: str, use_rth: bool, what_to_show: str):
+
+def fetch_historical(
+    ib: IB, contract, duration: str, bar_size: str, use_rth: bool, what_to_show: str
+):
     return ib.reqHistoricalData(
         contract,
         endDateTime="",
@@ -9,5 +12,5 @@ def fetch_historical(ib: IB, contract, duration: str, bar_size: str, use_rth: bo
         whatToShow=what_to_show,
         useRTH=use_rth,
         formatDate=1,
-        keepUpToDate=False
+        keepUpToDate=False,
     )
